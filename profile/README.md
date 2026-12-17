@@ -68,3 +68,9 @@ Block Strike and its original content belong to Rexet Studio and their respectiv
 The presence of a LICENSE file in a repository does not by itself grant permission to redistribute
 the original game, APK, or third-party assets; please respect their applicable rights when using
 these repositories. Rights holders may contact organization members regarding any concerns.
+
+---
+
+**Search terms:** Block Strike decompiled · Block Strike decompilation · Block Strike Unity project ·
+Block Strike APK recovery · Block Strike 6.1.4 · Block Strike 5.0.5 · Block Strike 3.7.0 ·
+blockstrike · IL2CPP decompilation · Unity reverse engineering.
