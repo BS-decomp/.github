@@ -18,7 +18,7 @@ its content belong to their respective owners.
 | --- | --- | --- | --- |
 | 3.7.0 | [BS-decomp/3.7.0](https://github.com/BS-decomp/3.7.0) | 2021.3.45f2 | ✅ Decompilation complete — recovered project, tooling, docs, build scripts |
 | 5.0.5 | [BS-decomp/5.0.5](https://github.com/BS-decomp/5.0.5) | 2021.3.45f2 | ✅ Decompilation complete — recovered project, tooling, docs; open runtime items are tracked in `docs/export-status.md` |
-| 6.1.4 | [BS-decomp/6.1.4](https://github.com/BS-decomp/6.1.4) | 2021.3.45f2 | 🚧 In development — export done, script repair in progress |
+| 6.1.4 | [BS-decomp/6.1.4](https://github.com/BS-decomp/6.1.4) | 2021.3.45f2 | ✅ Decompilation complete — recovered project, tooling, docs, build scripts |
 
 Archived versions, kept read-only for reference: [4.1.0](https://github.com/BS-decomp/4.1.0),
 [6.5.1](https://github.com/BS-decomp/6.5.1).
